@@ -1,0 +1,1 @@
+Incentive in form of resource or capital when working on an task or a small feature or component on open source application.
